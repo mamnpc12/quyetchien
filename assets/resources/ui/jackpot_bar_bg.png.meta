@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "1aaa90bc-e969-4fe6-b0e9-e2c5078e7b6e",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 696,
+  "height": 76,
+  "platformSettings": {},
+  "subMetas": {
+    "jackpot_bar_bg": {
+      "ver": "1.0.6",
+      "uuid": "25f27083-309f-40a1-b4af-4ada7c8de452",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "1aaa90bc-e969-4fe6-b0e9-e2c5078e7b6e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0.5,
+      "trimX": 7,
+      "trimY": 3,
+      "width": 682,
+      "height": 69,
+      "rawWidth": 696,
+      "rawHeight": 76,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

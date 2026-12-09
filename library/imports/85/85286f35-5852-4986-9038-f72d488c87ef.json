@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "sym_hat",
+    "texture": "bd26b08b-90e3-432f-9537-7bdd16ed499b",
+    "atlas": "",
+    "rect": [
+      10,
+      28,
+      240,
+      207
+    ],
+    "offset": [
+      2,
+      -3.5
+    ],
+    "originalSize": [
+      256,
+      256
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

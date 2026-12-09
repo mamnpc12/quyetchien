@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "sym_WILD",
+    "texture": "89de0d8f-ca73-428f-8b35-c3fa388ce41b",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      89,
+      108
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      89,
+      108
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

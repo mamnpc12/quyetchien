@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ui_nut_tang_toc_on",
+    "texture": "72ab552e-c63a-434e-b156-b78b4425e323",
+    "atlas": "",
+    "rect": [
+      3,
+      4,
+      123,
+      122
+    ],
+    "offset": [
+      0.5,
+      -1
+    ],
+    "originalSize": [
+      128,
+      128
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "hex_board_frame",
+    "texture": "5ddacb6b-db52-4544-9dd2-333426c9da48",
+    "atlas": "",
+    "rect": [
+      10,
+      5,
+      668,
+      588
+    ],
+    "offset": [
+      0,
+      11
+    ],
+    "originalSize": [
+      688,
+      620
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

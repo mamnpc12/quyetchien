@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ui_multiplier_arch",
+    "texture": "6fb7b00c-b91c-4a07-ae9e-d004eb6edaf9",
+    "atlas": "",
+    "rect": [
+      12,
+      0,
+      596,
+      148
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      620,
+      148
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

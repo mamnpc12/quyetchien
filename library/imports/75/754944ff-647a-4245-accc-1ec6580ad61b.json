@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ui_khung_so_du",
+    "texture": "3be859ff-3df5-4c75-b3e5-6b3a1c456144",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      175,
+      37
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      175,
+      37
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

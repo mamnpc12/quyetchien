@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "sym_whisky",
+    "texture": "9439497f-272c-4afc-987c-c59ced48f273",
+    "atlas": "",
+    "rect": [
+      54,
+      13,
+      151,
+      237
+    ],
+    "offset": [
+      1.5,
+      -3.5
+    ],
+    "originalSize": [
+      256,
+      256
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

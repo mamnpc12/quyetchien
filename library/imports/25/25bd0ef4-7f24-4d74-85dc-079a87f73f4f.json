@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "hex_board_stencil",
+    "texture": "affd62d1-8573-4f5d-ac3d-d0a0edf25d9a",
+    "atlas": "",
+    "rect": [
+      26,
+      43,
+      637,
+      535
+    ],
+    "offset": [
+      0.5,
+      -0.5
+    ],
+    "originalSize": [
+      688,
+      620
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

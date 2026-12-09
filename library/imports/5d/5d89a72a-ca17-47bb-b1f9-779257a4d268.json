@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ui_muc_cuoc",
+    "texture": "b594e24e-1f7b-41db-a310-858e0c6441d3",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      175,
+      37
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      175,
+      37
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

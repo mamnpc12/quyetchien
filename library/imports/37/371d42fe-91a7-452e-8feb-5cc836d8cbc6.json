@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "sym_boots",
+    "texture": "fa047586-63bc-47e2-bebd-1633686b2e86",
+    "atlas": "",
+    "rect": [
+      13,
+      22,
+      234,
+      218
+    ],
+    "offset": [
+      2,
+      -3
+    ],
+    "originalSize": [
+      256,
+      256
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

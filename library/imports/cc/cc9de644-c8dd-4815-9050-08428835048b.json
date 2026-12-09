@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "nguoimatnado",
+    "texture": "7f975343-8614-4215-8daf-c2c731cd36bd",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      70,
+      79
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      70,
+      79
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

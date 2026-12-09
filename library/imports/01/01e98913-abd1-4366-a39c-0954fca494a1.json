@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "sym_SCATTER",
+    "texture": "c560a9bf-2316-465c-8e5c-5fd14af9bc7b",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      86,
+      89
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      86,
+      89
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "freespin_counter_panel",
+    "texture": "7bc696cc-ae18-482c-8d3f-d816bf545f1c",
+    "atlas": "",
+    "rect": [
+      9,
+      7,
+      642,
+      165
+    ],
+    "offset": [
+      0,
+      -1.5
+    ],
+    "originalSize": [
+      660,
+      176
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

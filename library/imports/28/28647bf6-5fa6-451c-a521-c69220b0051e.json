@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "sym_bandit",
+    "texture": "ad8b6787-0d0d-4fc8-89bf-00006bd0e911",
+    "atlas": "",
+    "rect": [
+      10,
+      18,
+      240,
+      226
+    ],
+    "offset": [
+      2,
+      -3
+    ],
+    "originalSize": [
+      256,
+      256
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

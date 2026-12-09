@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "feature_buy_modal",
+    "texture": "40858b84-1cf0-416c-ae25-e5f74b77ebaa",
+    "atlas": "",
+    "rect": [
+      20,
+      16,
+      580,
+      602
+    ],
+    "offset": [
+      0,
+      3
+    ],
+    "originalSize": [
+      620,
+      640
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

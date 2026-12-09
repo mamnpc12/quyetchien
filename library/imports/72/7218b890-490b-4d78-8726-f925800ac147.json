@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "sym_gun",
+    "texture": "17cf6ea1-bfa6-4ea1-b2a3-5b8c8a535fb7",
+    "atlas": "",
+    "rect": [
+      17,
+      10,
+      226,
+      243
+    ],
+    "offset": [
+      2,
+      -3.5
+    ],
+    "originalSize": [
+      256,
+      256
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

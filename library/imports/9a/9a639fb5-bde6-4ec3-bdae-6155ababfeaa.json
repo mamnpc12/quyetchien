@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "win_banner",
+    "texture": "aa840e72-4df5-4ca0-a364-3ee4ee634c32",
+    "atlas": "",
+    "rect": [
+      11,
+      6,
+      618,
+      82
+    ],
+    "offset": [
+      0,
+      -1
+    ],
+    "originalSize": [
+      640,
+      92
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

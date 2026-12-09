@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ruou",
+    "texture": "8f983a30-7716-46dd-9e12-84f234d657dc",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      31,
+      36
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      31,
+      36
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

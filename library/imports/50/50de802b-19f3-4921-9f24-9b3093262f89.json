@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "sym_a",
+    "texture": "18076d47-4775-4c67-a364-8c3d73cbc714",
+    "atlas": "",
+    "rect": [
+      53,
+      49,
+      150,
+      147
+    ],
+    "offset": [
+      0,
+      5.5
+    ],
+    "originalSize": [
+      256,
+      256
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

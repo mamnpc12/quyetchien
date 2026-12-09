@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "jackpot_bar_bg",
+    "texture": "1aaa90bc-e969-4fe6-b0e9-e2c5078e7b6e",
+    "atlas": "",
+    "rect": [
+      7,
+      3,
+      682,
+      69
+    ],
+    "offset": [
+      0,
+      0.5
+    ],
+    "originalSize": [
+      696,
+      76
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}
